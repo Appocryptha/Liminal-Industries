@@ -1,93 +1,38 @@
 ServerEvents.recipes(event => {
 
-	event.custom({
-		"type": "lychee:block_interacting",
-		"item_in": {
-			"tag": "forge:tools/axes"
-		},
-		"block_in": "kubejs:wallpaper1",
-		"post": [
-			{
-				"type": "execute",
-				"command": "playsound minecraft:item.axe.strip master @a ~ ~ ~ 1 1"
-			},
-			{
-				"type": "execute",
-				"command": "give @a[limit=1,sort=nearest] kubejs:wallpaper"
-			},
-			{
-				"type": "place",
-				"block": "kubejs:stripped_wallpaper"
-			},
-			{
-				"type": "damage_item"
-			}
-		]
-})
-
-	event.custom({
+	event.custom({ //this just needs to stay to prevent the regular brushing animation
 		"type": "lychee:block_interacting",
 		"item_in": {
 			"item": "minecraft:brush"
 		},
 		"block_in": "kubejs:carpet",
 		"post": [
-			//this just needs to stay to prevent the regular brushing animation, idk why
+			
 		]
 })
 
-
-	event.custom({
+	event.custom({ //this needs to stay to prevent the sponge from being placed down visually for a moment
 		"type": "lychee:block_interacting",
 		"item_in": {
 			"item": "minecraft:sponge"
 		},
 		"block_in": "kubejs:soggy_carpet",
 		"post": [
-			{
-				"type": "execute",
-				"command": "particle minecraft:cloud ~ ~0.2 ~ 0.5 0.1 0.5 0.001 5 force",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "playsound minecraft:block.coral_block.place master @a ~ ~ ~ 1 0",
-				"hide": "true"
-			},
-			{
-				"type": "place",
-				"block": "kubejs:carpet"
-			},
-			{
-				"type": "execute",
-				"command": "give @a[limit=1,sort=nearest] wet_sponge",
-				"hide": "true"
-			}
+			
 		]
 })
-/*
-	event.custom({
+
+	event.custom({ //this needs to stay to prevent the sponge from being placed down visually for a moment
 		"type": "lychee:block_interacting",
 		"item_in": {
-			"item": "kubejs:carpet_dust"
+			"item": "minecraft:wet_sponge"
 		},
-		"block_in": "kubejs:soggy_carpet",
+		"block_in": "kubejs:carpet",
 		"post": [
-			{
-				"type": "execute",
-				"command": "particle minecraft:cloud ~ ~0.2 ~ 0.5 0.1 0.5 0.001 5 force"
-			},
-			{
-				"type": "execute",
-				"command": "playsound minecraft:block.coral_block.place master @a ~ ~ ~ 1 0"
-			},
-			{
-				"type": "execute",
-				"command": "give @a[limit=1,sort=nearest] clay_ball"
-			}
+			
 		]
 })
-*/
+
 	event.custom({
 		"type": "lychee:block_interacting",
 		"item_in": {
@@ -112,106 +57,6 @@ ServerEvents.recipes(event => {
 		]
 })
 
-event.custom({
-	"type": "lychee:block_interacting",
-	"item_in": {
-		"item": "minecraft:wet_sponge"
-	},
-	"block_in": "kubejs:carpet",
-	"post": [
-		{
-			"type": "execute",
-			"command": "playsound minecraft:block.coral_block.place master @a ~ ~ ~ 1 0",
-			"hide": "true"
-		},
-		{
-			"type": "execute",
-			"command": "fill ~1 ~ ~ ~-1 ~ ~ kubejs:soggy_carpet replace kubejs:carpet",
-			"hide": "true"
-		},
-		{
-			"type": "execute",
-			"command": "fill ~ ~ ~1 ~ ~ ~-1 kubejs:soggy_carpet replace kubejs:carpet",
-			"hide": "true"
-		},
-		{
-			"type": "execute",
-			"command": "particle minecraft:falling_water ~ ~0.1 ~ 1 0 1 0 100 force",
-			"hide": "true"
-		},
-		{
-			"type": "execute",
-			"command": "give @a[limit=1,sort=nearest] sponge",
-			"hide": "true"
-		}
-	]
-})
-
-	event.custom({
-		"type": "lychee:block_clicking",
-		"item_in": {
-			"tag": "forge:tools/knives"
-		},
-		"block_in": "kubejs:carpet",
-		"post": [
-			{
-				"type": "execute",
-				"command": "function backrooms:carpet_fix",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "execute if block ~ ~1 ~ minecraft:air run give @a[limit=1,sort=nearest] kubejs:cut_carpet",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "execute if block ~ ~1 ~ minecraft:air run playsound minecraft:block.wool.break master @a ~ ~ ~ 1 1.5",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "execute if block ~ ~1 ~ minecraft:air run setblock ~ ~ ~ kubejs:floor_tiles",
-				"hide": "true"
-			},
-			{
-				"type": "damage_item"
-			}
-		]
-})
-
-	event.custom({
-		"type": "lychee:block_clicking",
-		"item_in": {
-			"tag": "forge:tools/knives"
-		},
-		"block_in": "kubejs:soggy_carpet",
-		"post": [
-			{
-				"type": "execute",
-				"command": "function backrooms:carpet_fix",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "execute if block ~ ~1 ~ minecraft:air run give @a[limit=1,sort=nearest] kubejs:cut_carpet",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "execute if block ~ ~1 ~ minecraft:air run playsound minecraft:block.wool.break master @a ~ ~ ~ 1 1.5",
-				"hide": "true"
-			},
-			{
-				"type": "execute",
-				"command": "execute if block ~ ~1 ~ minecraft:air run setblock ~ ~ ~ kubejs:floor_tiles",
-				"hide": "true"
-			},
-			{
-				"type": "damage_item"
-			}
-		]
-})
 
 	event.custom({
 		"type": "lychee:block_clicking",
@@ -326,3 +171,60 @@ BlockEvents.rightClicked('minecraft:water_cauldron', event => {
 	event.item.count--
 	
 })
+
+BlockEvents.rightClicked('kubejs:soggy_carpet', event => {
+	if(event.item.id!='minecraft:sponge'){return;}
+	let pos = event.block.pos
+	event.server.runCommandSilent(`particle minecraft:cloud ${pos.x} ${pos.y+1.7} ${pos.z} 0.5 0.1 0.5 0.001 5 force`)
+	event.server.runCommandSilent(`playsound minecraft:block.coral_block.place master @a ${pos.x} ${pos.y} ${pos.z} 1 0`)
+	event.block.set("kubejs:carpet")
+	if(event.item.count>1){
+		event.item.count--
+		event.player.give(Item.of('minecraft:wet_sponge'))
+	} else {
+		let realhand = event.hand=="MAIN_HAND" ? "mainhand" : "offhand"
+		event.server.runCommandSilent(`item replace entity ${event.player.uuid} weapon.${realhand} with minecraft:wet_sponge`)
+	}
+	event.cancel()
+})
+
+BlockEvents.rightClicked('kubejs:carpet', event => {
+	if(event.item.id!='minecraft:wet_sponge'){return;}
+	let pos = event.block.pos
+	event.server.runCommandSilent(`particle minecraft:falling_water ${pos.x} ${pos.y+1.1} ${pos.z} 1 0 1 0 100 force`)
+	event.server.runCommandSilent(`playsound minecraft:block.coral_block.place master @a ${pos.x} ${pos.y} ${pos.z} 1 0`)
+	event.server.runCommandSilent(`fill ${pos.x+1} ${pos.y} ${pos.z} ${pos.x-1} ${pos.y} ${pos.z} kubejs:soggy_carpet replace kubejs:carpet`)
+	event.server.runCommandSilent(`fill ${pos.x} ${pos.y} ${pos.z+1} ${pos.x} ${pos.y} ${pos.z-1} kubejs:soggy_carpet replace kubejs:carpet`)
+	if(event.item.count>1){
+		event.item.count--
+		event.player.give(Item.of('minecraft:sponge'))
+	} else {
+		let realhand = event.hand=="MAIN_HAND" ? "mainhand" : "offhand"
+		event.server.runCommandSilent(`item replace entity ${event.player.uuid} weapon.${realhand} with minecraft:sponge`)
+	}
+	//doing it this way makes it so the sponge actually stays in the players hand! this was annoying me quite a bit
+	event.cancel()
+})
+
+BlockEvents.leftClicked('kubejs:carpet', event => { //doing it this way ensures that the player who cuts the carpet is the one who receives the carpet
+	if(!event.item.hasTag("forge:tools/knives")){return;}
+	let pos = event.block.pos
+	event.server.runCommandSilent(`execute positioned ${pos.x} ${pos.y} ${pos.z} run function backrooms:carpet_fix`)
+	if(!event.block.up.blockState.isAir()){return;}
+	event.block.set('kubejs:floor_tiles')
+	event.player.give(Item.of('kubejs:cut_carpet'))
+	event.player.damageHeldItem("MAIN_HAND",1)
+	event.server.runCommandSilent(`playsound minecraft:block.wool.break master @a ${pos.x} ${pos.y} ${pos.z} 1 1.5`)
+})
+
+BlockEvents.leftClicked('kubejs:soggy_carpet', event => { //doing it this way ensures that the player who cuts the carpet is the one who receives the carpet
+	if(!event.item.hasTag("forge:tools/knives")){return;}
+	let pos = event.block.pos
+	event.server.runCommandSilent(`execute positioned ${pos.x} ${pos.y} ${pos.z} run function backrooms:carpet_fix`)
+	if(!event.block.up.blockState.isAir()){return;}
+	event.block.set('kubejs:floor_tiles')
+	event.player.give(Item.of('kubejs:cut_carpet'))
+	event.player.damageHeldItem("MAIN_HAND",1)
+	event.server.runCommandSilent(`playsound minecraft:block.wool.break master @a ${pos.x} ${pos.y} ${pos.z} 1 1.5`)
+})
+
