@@ -1,6 +1,6 @@
 {
     "name": "Summoning a Skeleton",
-    "icon": "minecraft:spawn_skeleton",
+    "icon": "minecraft:skeleton_spawn_egg",
     "category": "patchouli:basic_summoning",
     "pages": [
 	    {

@@ -1,0 +1,17 @@
+{
+    "name": "激活现实框架",
+    "icon": "kubejs:data_chip1",
+    "category": "patchouli:multiblock",
+    "pages": [
+	    {
+            "type": "patchouli:spotlight",
+            "item": "kubejs:data_chip1",
+			"title": "激活",
+			"text": "要激活现实框架，您必须在操纵器上方放置现实充能器，并使用数据芯片右击操纵器。$(br2)如果您已正确构建结构，则框架将激活，消耗现实充能器，并根据数据芯片的种子启动生成过程。生成过程大约需要2分钟。"
+		},
+		{
+            "type": "patchouli:crafting",
+			"recipe": "backrooms:data_chip_1",
+			"recipe2": "backrooms:data_chip_2"
+		}
+]}

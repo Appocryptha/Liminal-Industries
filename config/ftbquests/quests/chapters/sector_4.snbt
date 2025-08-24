@@ -13,7 +13,17 @@
 				"6425A4B344A3E70F"
 				"16BED30DF56C2600"
 			]
+			description: [
+				"{quest.5.osmium.desc0}"
+				""
+				"{quest.5.osmium.desc1}"
+			]
 			id: "2A8B73B53DE73CC6"
+			rewards: [{
+				id: "342B6FFEA40A23F7"
+				item: "supplementaries:confetti_popper"
+				type: "item"
+			}]
 			tasks: [{
 				id: "4E23BA1760FD6CF1"
 				item: "mekanism:ingot_osmium"
@@ -25,22 +35,17 @@
 		{
 			dependencies: ["16BED30DF56C2600"]
 			description: [
-				"Some of the Reality Chips generate ores that are quite valuable. "
+				"{quest.5.miner.desc0}"
 				""
-				"Setting up some automated mining operation might be a good idea."
+				"{quest.5.miner.desc1}"
 			]
 			icon: "minecraft:diamond"
 			id: "441BC926A39965BD"
-			subtitle: "Your Ores are Mine Now"
+			subtitle: "{quest.5.miner.subtitle}"
 			tasks: [
 				{
 					id: "69C59761E498F70E"
 					item: "minecraft:raw_iron"
-					type: "item"
-				}
-				{
-					id: "3F7099F1E848ED49"
-					item: "minecraft:raw_copper"
 					type: "item"
 				}
 				{
@@ -64,7 +69,7 @@
 					type: "item"
 				}
 			]
-			title: "Reality Miner"
+			title: "{quest.5.miner.title}"
 			x: -6.0d
 			y: 20.0d
 		}
@@ -72,6 +77,11 @@
 			dependencies: ["2A8B73B53DE73CC6"]
 			id: "5F3345E00BDA38CF"
 			shape: "gear"
+			rewards: [{
+				id: "236B0D59A6B85533"
+				item: "supplementaries:confetti_popper"
+				type: "item"
+			}]
 			tasks: [{
 				id: "11EEA87ABB4EA12E"
 				item: "mekanism:metallurgic_infuser"
@@ -125,6 +135,11 @@
 			dependencies: ["7293389236F492AE"]
 			id: "0469BCAF1F2A490F"
 			shape: "circle"
+			rewards: [{
+				id: "0241E62177D321AD"
+				item: "kubejs:party_popper"
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "0DE1A48509E4D7CD"
@@ -174,7 +189,7 @@
 					type: "item"
 				}
 			]
-			title: "Artificial Intelligence"
+			title: "{quest.5.ai.title}"
 			x: 0.0d
 			y: 52.0d
 		}
@@ -187,10 +202,11 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 73.5d
+			y: 75.0d
 		}
 		{
 			dependencies: ["16BED30DF56C2600"]
+			description: ["{quest.5.ender_dust.desc0}"]
 			icon: "ae2:ender_dust"
 			id: "6DA0C1A9A1E1AC7B"
 			rewards: [{
@@ -211,7 +227,7 @@
 					type: "item"
 				}
 			]
-			title: "Stone to Dust"
+			title: "{quest.5.ender_dust.title}"
 			x: 0.0d
 			y: 20.0d
 		}
@@ -243,6 +259,11 @@
 			dependencies: ["4D4A26DE9CDBAA45"]
 			id: "7EBD9990CD506CE0"
 			shape: "gear"
+			rewards: [{
+				id: "777F2D1C7DF109B7"
+				item: "supplementaries:confetti_popper"
+				type: "item"
+			}]
 			tasks: [{
 				id: "6D4C065958B697C3"
 				item: "mekanism:osmium_compressor"
@@ -260,79 +281,38 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 85.0d
+			y: 86.5d
 		}
 		{
 			dependencies: ["6991AF4506CB5086"]
 			id: "1C652ACF84E2883C"
+			rewards: [{
+				id: "70D3436E811BCD67"
+				item: "supplementaries:confetti_popper"
+				type: "item"
+			}]
 			tasks: [{
 				id: "57D514C6452FA443"
 				item: "mekanism:chemical_injection_chamber"
 				type: "item"
 			}]
 			x: 0.0d
-			y: 76.0d
+			y: 77.5d
 		}
 		{
 			dependencies: ["3BDAAFC3E00E1C72"]
+			description: [
+				"{quest.5.froglights.desc0}"
+				""
+				"{quest.5.froglights.desc1}"
+			]
 			icon: "minecraft:ochre_froglight"
 			id: "34D7245BC72FBAD5"
-			rewards: [
-				{
-					id: "0360E3B0698DEB5F"
-					item: {
-						Count: 1
-						id: "fairylights:hanging_lights"
-						tag: {
-							pattern: [{
-								Count: 1b
-								id: "fairylights:fairy_light"
-								tag: {
-									color: 16701501
-								}
-							}]
-							string: "fairylights:black_string"
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "343527B24A2C3F8F"
-					item: {
-						Count: 1
-						id: "fairylights:hanging_lights"
-						tag: {
-							pattern: [{
-								Count: 1b
-								id: "fairylights:fairy_light"
-								tag: {
-									color: 16351261
-								}
-							}]
-							string: "fairylights:black_string"
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "79E6C8AE63DCC3AB"
-					item: {
-						Count: 1
-						id: "fairylights:hanging_lights"
-						tag: {
-							pattern: [{
-								Count: 1b
-								id: "fairylights:fairy_light"
-								tag: {
-									color: 11546150
-								}
-							}]
-							string: "fairylights:black_string"
-						}
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "248315258BBA0EE3"
+				item: "plushie_buddies:plushie_magma_cube"
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "42ABD6B70E47B6E2"
@@ -345,14 +325,20 @@
 					type: "item"
 				}
 			]
-			title: "Froglights"
+			title: "{quest.5.froglights.title}"
 			x: 8.0d
 			y: 57.5d
 		}
 		{
 			dependencies: ["08AA2EDF465DE029"]
+			description: ["{quest.5.frog.desc0}"]
 			icon: "minecraft:frogspawn"
 			id: "3BDAAFC3E00E1C72"
+			rewards: [{
+				id: "3FAEF626D730FB3B"
+				item: "plushie_buddies:plushie_frog"
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 2L
@@ -371,7 +357,7 @@
 					type: "item"
 				}
 			]
-			title: "Frogspawn"
+			title: "{quest.5.frog.title}"
 			x: 8.0d
 			y: 47.0d
 		}
@@ -384,7 +370,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 82.5d
+			y: 84.0d
 		}
 		{
 			dependencies: [
@@ -438,18 +424,44 @@
 		}
 		{
 			dependencies: ["5EE912358F2227BA"]
+			description: [
+				"{quest.5.moderate_summoning.desc0}"
+				""
+				"{quest.5.moderate_summoning.desc1}"
+			]
+			icon: "kubejs:moderate_soul_gem"
 			id: "08AA2EDF465DE029"
-			tasks: [{
-				id: "7A6A8FCEE4A00064"
+			rewards: [{
+				count: 2
+				id: "7971960BAF8D9C94"
 				item: "kubejs:moderate_soul_gem"
 				type: "item"
 			}]
-			title: "Moderate Summoning"
+			subtitle: "{quest.5.moderate_summoning.subtitle}"
+			tasks: [
+				{
+					id: "13641B3DF8F4318F"
+					item: "eidolon:necrotic_focus"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "20B52DBF82A26666"
+					item: "kubejs:moderate_soul_gem"
+					type: "item"
+				}
+			]
+			title: "{quest.5.moderate_summoning.title}"
 			x: 0.0d
 			y: 42.5d
 		}
 		{
 			dependencies: ["08AA2EDF465DE029"]
+			description: [
+				"{quest.5.wither.desc0}"
+				""
+				"{quest.5.wither.desc1}"
+			]
 			icon: {
 				Count: 1
 				id: "endrem:wither_eye"
@@ -458,6 +470,19 @@
 				}
 			}
 			id: "557617650FFA7BF8"
+			rewards: [
+				{
+					id: "2D0FBF5BFF8D1306"
+					item: "plushie_buddies:plushie_wither"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7885CE282162AE91"
+					item: "plushie_buddies:plushie_wither_skeleton"
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			tasks: [
 				{
@@ -489,7 +514,7 @@
 					type: "item"
 				}
 			]
-			title: "Tripple Skulls"
+			title: "{quest.5.wither.title}"
 			x: -8.0d
 			y: 47.0d
 		}
@@ -501,6 +526,11 @@
 			]
 			id: "020D04D0081B0376"
 			shape: "gear"
+			rewards: [{
+				id: "5A7633D75CB683D5"
+				item: "kubejs:party_popper"
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "67A860BBD22A2AFE"
@@ -514,19 +544,6 @@
 			dependencies: ["6425A4B344A3E70F"]
 			icon: "kubejs:reality_controller_running"
 			id: "16BED30DF56C2600"
-			rewards: [
-				{
-					count: 3
-					id: "0CDAB4E41CA24CF9"
-					item: "kubejs:party_popper"
-					type: "item"
-				}
-				{
-					id: "2BC7B82C0195BB7D"
-					item: "botania:record_gaia_1"
-					type: "item"
-				}
-			]
 			shape: "gear"
 			size: 3.0d
 			tasks: [{
@@ -576,9 +593,9 @@
 		{
 			dependencies: ["2C65A876EF00F270"]
 			description: [
-				"The Cryptic Eye can be created by right-clicking a lot of enchanted books on a block of experience."
+				"{quest.5.cryptic_eye.desc0}"
 				""
-				"The fact that it slowly gains more sentience over time does not really seem to bother you..."
+				"{quest.5.cryptic_eye.desc1}"
 			]
 			icon: {
 				Count: 1
@@ -590,7 +607,7 @@
 			id: "7C74C4D1572E5A39"
 			shape: "hexagon"
 			size: 2.0d
-			subtitle: "Absorbing Knowlege"
+			subtitle: "{quest.5.cryptic_eye.subtitle}"
 			tasks: [
 				{
 					id: "514A7F9CB6DB9A7D"
@@ -615,12 +632,15 @@
 					type: "item"
 				}
 			]
-			title: "Cryptic Eye"
+			title: "{quest.5.cryptic_eye.title}"
 			x: 0.0d
-			y: 93.0d
+			y: 94.5d
 		}
 		{
-			dependencies: ["020D04D0081B0376"]
+			dependencies: [
+				"020D04D0081B0376"
+				"71B9B26E6BA141F3"
+			]
 			id: "245653B3451C76FA"
 			shape: "hexagon"
 			tasks: [{
@@ -635,7 +655,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 73.0d
+			y: 75.0d
 		}
 		{
 			dependencies: ["20BB0A14D35143A3"]
@@ -659,6 +679,11 @@
 			dependencies: ["4D4A26DE9CDBAA45"]
 			id: "1C7A15BF5B8AF3FB"
 			shape: "gear"
+			rewards: [{
+				id: "7C844BDBE7B374D1"
+				item: "supplementaries:confetti_popper"
+				type: "item"
+			}]
 			tasks: [{
 				id: "6183DBD92D769449"
 				item: "mekanism:pressurized_reaction_chamber"
@@ -683,12 +708,13 @@
 					type: "item"
 				}
 			]
-			title: "Divided by Zero"
+			title: "{quest.5.error.title}"
 			x: 3.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["16BED30DF56C2600"]
+			description: ["{quest.5.blaze_cake.desc0}"]
 			icon: "create:blaze_cake"
 			id: "7321D8BB155B472C"
 			rewards: [{
@@ -713,7 +739,7 @@
 					type: "item"
 				}
 			]
-			title: "Why is it Spicy???"
+			title: "{quest.5.blaze_cake.title}"
 			x: 6.0d
 			y: 20.0d
 		}
@@ -734,7 +760,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 91.0d
+			y: 92.5d
 		}
 		{
 			dependencies: [
@@ -756,7 +782,7 @@
 				type: "item"
 			}]
 			x: -3.0d
-			y: 91.0d
+			y: 92.5d
 		}
 		{
 			dependencies: ["46BDA25C56FAA3E0"]
@@ -770,13 +796,13 @@
 				}
 				type: "item"
 			}]
-			title: "For All Time. Always."
+			title: "{quest.5.tempad.title}"
 			x: -6.0d
 			y: 66.5d
 		}
 		{
 			dependencies: ["7321D8BB155B472C"]
-			description: ["When a Shadowgem Block is right-clicked with Chromatic Compound, it will turn into Shadow Steel."]
+			description: ["{quest.5.dark.desc0}"]
 			icon: "create:shadow_steel"
 			id: "26F8FABDCAB3E581"
 			rewards: [{
@@ -785,7 +811,7 @@
 				item: "minecraft:experience_bottle"
 				type: "item"
 			}]
-			subtitle: "Powers Beyond your Comprehension"
+			subtitle: "{quest.5.dark.subtitle}"
 			tasks: [
 				{
 					id: "77CAA64BAE3A37EA"
@@ -812,7 +838,7 @@
 					type: "item"
 				}
 			]
-			title: "Dark Magic"
+			title: "{quest.5.dark.title}"
 			x: 6.0d
 			y: 23.5d
 		}
@@ -838,6 +864,11 @@
 			dependencies: ["2CE95C36B45CCF4B"]
 			icon: "ae2:quantum_entangled_singularity"
 			id: "2C65A876EF00F270"
+			rewards: [{
+				id: "1FDAE3D6EA8381A4"
+				item: "kubejs:party_popper"
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [
 				{
@@ -857,16 +888,25 @@
 					type: "item"
 				}
 			]
-			title: "String Theory"
+			title: "{quest.5.string.title}"
 			x: 0.0d
-			y: 88.0d
+			y: 89.5d
 		}
 		{
-			description: ["You can summon Dragon's Breath using the summoning brazier. You need to be quick to pick it up, so have your bottles ready."]
+			description: ["{quest.5.dragon_breath.desc0}"]
 			icon: "minecraft:dragon_breath"
 			id: "285A77D18A6A95CF"
 			shape: "square"
-			subtitle: "Fire comes from the Breath"
+			rewards: [{
+				id: "771D922CD73C75BE"
+				item: {
+					Count: 1
+					id: "plushie_buddies:plushie_enderdragon"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "{quest.5.dragon_breath.subtitle}"
 			tasks: [
 				{
 					count: 9L
@@ -880,15 +920,15 @@
 					type: "item"
 				}
 			]
-			title: "Dragon's Breath"
+			title: "{quest.5.dragon_breath.title}"
 			x: -3.0d
-			y: 88.0d
+			y: 89.5d
 		}
 		{
 			dependencies: ["4D4A26DE9CDBAA45"]
 			icon: "ae2:singularity"
 			id: "46BDA25C56FAA3E0"
-			subtitle: "Feed the Singularity"
+			subtitle: "{quest.5.singularity.subtitle}"
 			tasks: [
 				{
 					id: "415ACB92B1624F57"
@@ -936,19 +976,24 @@
 		{
 			dependencies: ["1C652ACF84E2883C"]
 			description: [
-				"The reality Frame can be used to warp in a black hole."
+				"{quest.5.antimatter.desc0}"
 				""
-				"The process is the same as normal. However, the modified data chip should be used instead of a normal one to start the warping."
+				"{quest.5.antimatter.desc1}"
 				""
-				"When the back hole has formed you can right-click it with a singularity."
-				"The singularity will be consumed and the back hole will spit out pieces of antimatter in return."
+				"{quest.5.antimatter.desc2}"
+				"{quest.5.antimatter.desc3}"
 				""
-				"The Reality Frame information book can be consulted for more information."
+				"{quest.5.antimatter.desc4}"
 			]
 			icon: "kubejs:data_chip_infinity"
 			id: "6474DAB2246BD65F"
+			rewards: [{
+				id: "5AEB9F48F4B9CB26"
+				item: "kubejs:party_popper"
+				type: "item"
+			}]
 			size: 2.0d
-			subtitle: "Warping in a Black Hole"
+			subtitle: "{quest.5.antimatter.subtitle}"
 			tasks: [
 				{
 					id: "2E8EB1BC8F68618F"
@@ -976,9 +1021,9 @@
 					type: "item"
 				}
 			]
-			title: "Inside these Equations there are Monsters"
+			title: "{quest.5.antimatter.title}"
 			x: 0.0d
-			y: 79.0d
+			y: 80.5d
 		}
 		{
 			dependencies: ["08AA2EDF465DE029"]
@@ -998,6 +1043,37 @@
 			x: -4.0d
 			y: 47.0d
 		}
+		{
+			icon: "minecraft:beehive"
+			id: "71B9B26E6BA141F3"
+			rewards: [
+				{
+					count: 3
+					id: "7848A53424C8FE3D"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					id: "26F231581A052D0B"
+					item: "plushie_buddies:plushie_bee"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B480A6A299153B2"
+					item: "minecraft:beehive"
+					type: "item"
+				}
+				{
+					id: "1FA8EA43AC45B072"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 71.0d
+		}
 	]
-	title: "Chapter 5"
+	title: "{quest.chapter_5.title}"
 }

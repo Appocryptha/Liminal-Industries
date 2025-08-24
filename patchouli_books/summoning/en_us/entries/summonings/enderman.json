@@ -14,7 +14,7 @@
 			"type": "patchouli:brazier",
 			"input1": "kubejs:moderate_soul_gem",
 			"input2": "minecraft:end_stone",
-			"input3": "thermal:ender_pearl_dust",
+			"input3": "ae2:ender_dust",
 			"input4": "kubejs:moderate_soul_gem"
 		}
 ]}
