@@ -18,6 +18,12 @@ customization {
 }
 
 customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+customization {
   action = backgroundoptions
   keepaspectratio = false
 }
