@@ -18,15 +18,15 @@ execute at @e[type=marker,name=reality_core,tag=running,limit=1,sort=nearest] ru
 execute at @e[type=marker,name=reality_core,tag=running,limit=1,sort=nearest] run fill ~ ~-4 ~-4 ~ ~-4 ~-4 kubejs:reality_controller[facing=north] replace kubejs:reality_controller_running
 
 #outcomes
-execute at @e[type=marker,name=reality_core,tag=cave,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_cave
-execute at @e[type=marker,name=reality_core,tag=nether,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_nether
-execute at @e[type=marker,name=reality_core,tag=osmium,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_osmium
-execute at @e[type=marker,name=reality_core,tag=grass,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_grass
-execute at @e[type=marker,name=reality_core,tag=diamonds,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_diamonds
-execute at @e[type=marker,name=reality_core,tag=blaze,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_blaze
-execute at @e[type=marker,name=reality_core,tag=pyramid,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_pyramid
-execute at @e[type=marker,name=reality_core,tag=end,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_end
-execute at @e[type=marker,name=reality_core,tag=error,limit=1,sort=nearest] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_error
-execute at @e[type=marker,name=reality_core,tag=blackhole,limit=1,sort=nearest] positioned ~ ~ ~ run function backrooms:blackhole
+execute at @e[type=marker,name=reality_core,tag=cave,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_cave
+execute at @e[type=marker,name=reality_core,tag=nether,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_nether
+execute at @e[type=marker,name=reality_core,tag=osmium,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_osmium
+execute at @e[type=marker,name=reality_core,tag=grass,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_grass
+execute at @e[type=marker,name=reality_core,tag=diamonds,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_diamonds
+execute at @e[type=marker,name=reality_core,tag=blaze,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_blaze
+execute at @e[type=marker,name=reality_core,tag=pyramid,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_pyramid
+execute at @e[type=marker,name=reality_core,tag=end,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_end
+execute at @e[type=marker,name=reality_core,tag=error,limit=1,sort=nearest,scores={timer=1200..}] positioned ~-3 ~-3 ~-3 run place template backrooms:reality_error
+execute at @e[type=marker,name=reality_core,tag=blackhole,limit=1,sort=nearest,scores={timer=1200..}] positioned ~ ~ ~ run function backrooms:blackhole
 
 kill @e[type=marker,name=reality_core,limit=1,sort=nearest]
